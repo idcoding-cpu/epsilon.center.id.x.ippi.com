@@ -1,0 +1,920 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101c32">
+<title>Epsilon Center ID | Public Complaint Center</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+ --navy:#101c32;
+ --blue:#243c60;
+ --red:#d94b55;
+ --bg:#f5f7fa;
+ --white:#ffffff;
+ --text:#202b3c;
+ --muted:#748094;
+ --border:#e7ebf0;
+}
+
+* {
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ scroll-behavior:smooth;
+}
+
+body {
+ font-family:'DM Sans',sans-serif;
+ background:var(--bg);
+ color:var(--text);
+ line-height:1.7;
+}
+
+a {text-decoration:none;color:inherit}
+button {font-family:inherit;cursor:pointer}
+
+.navbar {
+ position:sticky;
+ top:0;
+ z-index:100;
+ background:rgba(255,255,255,.96);
+ border-bottom:1px solid var(--border);
+ backdrop-filter:blur(12px);
+}
+
+.nav-inner {
+ max-width:1150px;
+ margin:auto;
+ padding:17px 24px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+
+.logo {
+ display:flex;
+ align-items:center;
+ gap:11px;
+ font-family:'Manrope',sans-serif;
+ font-weight:800;
+ font-size:19px;
+ color:var(--navy);
+}
+
+.logo-icon {
+ width:39px;
+ height:39px;
+ background:var(--navy);
+ color:white;
+ border-radius:10px;
+ display:grid;
+ place-items:center;
+ font-weight:800;
+}
+
+.logo small {
+ display:block;
+ font-size:10px;
+ color:var(--muted);
+ letter-spacing:1.4px;
+ font-weight:600;
+}
+
+.nav-links {
+ display:flex;
+ gap:30px;
+ align-items:center;
+ font-size:13px;
+ font-weight:600;
+ color:#647084;
+}
+
+.nav-links a:hover {color:var(--red)}
+
+.nav-button {
+ background:var(--navy);
+ color:white!important;
+ padding:11px 19px;
+ border-radius:7px;
+}
+
+.menu-btn {
+ display:none;
+ border:0;
+ background:none;
+ font-size:25px;
+ color:var(--navy);
+}
+
+.container {
+ max-width:1150px;
+ margin:auto;
+ padding-left:24px;
+ padding-right:24px;
+}
+
+.hero {
+ background:var(--navy);
+ color:white;
+ padding:105px 0 110px;
+ position:relative;
+ overflow:hidden;
+}
+
+.hero:after {
+ content:"";
+ position:absolute;
+ width:500px;
+ height:500px;
+ border:1px solid rgba(255,255,255,.08);
+ border-radius:50%;
+ right:-130px;
+ top:-140px;
+ box-shadow:0 0 0 55px rgba(255,255,255,.025),
+ 0 0 0 110px rgba(255,255,255,.02);
+}
+
+.hero-content {
+ position:relative;
+ z-index:2;
+ max-width:720px;
+}
+
+.tag {
+ display:inline-block;
+ font-size:11px;
+ font-weight:700;
+ letter-spacing:2px;
+ color:#ff9b9f;
+ margin-bottom:22px;
+}
+
+.hero h1 {
+ font-family:'Manrope',sans-serif;
+ font-size:clamp(35px,5vw,58px);
+ line-height:1.18;
+ font-weight:800;
+ margin-bottom:22px;
+}
+
+.hero h1 span {color:#ff737b}
+
+.hero p {
+ max-width:610px;
+ color:#c0cada;
+ font-size:15px;
+ margin-bottom:32px;
+}
+
+.actions {
+ display:flex;
+ flex-wrap:wrap;
+ gap:12px;
+}
+
+.btn {
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ padding:13px 23px;
+ border-radius:7px;
+ font-size:13px;
+ font-weight:700;
+ transition:.2s;
+ border:1px solid transparent;
+}
+
+.btn-primary {
+ background:var(--red);
+ color:white;
+}
+
+.btn-primary:hover {background:#bd3d48;transform:translateY(-2px)}
+
+.btn-outline {
+ color:white;
+ border-color:#65758d;
+}
+
+.btn-outline:hover {background:#263750}
+
+.section {
+ padding:85px 0;
+}
+
+.section-heading {
+ max-width:620px;
+ margin-bottom:38px;
+}
+
+.eyebrow {
+ font-size:11px;
+ letter-spacing:2px;
+ font-weight:800;
+ color:var(--red);
+ text-transform:uppercase;
+}
+
+.section-heading h2 {
+ font-family:'Manrope',sans-serif;
+ font-size:32px;
+ color:var(--navy);
+ line-height:1.3;
+ margin:10px 0 12px;
+}
+
+.section-heading p {
+ font-size:14px;
+ color:var(--muted);
+}
+
+.cards {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:19px;
+}
+
+.card {
+ background:white;
+ border:1px solid var(--border);
+ border-radius:12px;
+ padding:27px;
+ transition:.25s;
+}
+
+.card:hover {
+ transform:translateY(-4px);
+ border-color:#cbd3df;
+ box-shadow:0 12px 30px rgba(16,28,50,.05);
+}
+
+.card-icon {
+ width:44px;
+ height:44px;
+ border-radius:10px;
+ background:#fcebed;
+ color:var(--red);
+ display:grid;
+ place-items:center;
+ font-size:19px;
+ margin-bottom:20px;
+}
+
+.card h3 {
+ font-size:16px;
+ color:var(--navy);
+ margin-bottom:9px;
+}
+
+.card p {
+ color:var(--muted);
+ font-size:13px;
+}
+
+.about {
+ background:white;
+}
+
+.about-grid {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:65px;
+ align-items:center;
+}
+
+.about-panel {
+ background:var(--navy);
+ color:white;
+ padding:38px;
+ border-radius:13px;
+}
+
+.about-panel h3 {
+ font-family:'Manrope',sans-serif;
+ font-size:23px;
+ margin-bottom:14px;
+}
+
+.about-panel p {
+ font-size:13px;
+ color:#c3cddd;
+}
+
+.about-info h2 {
+ font-family:'Manrope',sans-serif;
+ font-size:31px;
+ line-height:1.3;
+ color:var(--navy);
+ margin:12px 0 18px;
+}
+
+.about-info p {
+ color:var(--muted);
+ font-size:14px;
+ margin-bottom:15px;
+}
+
+.partner {
+ display:flex;
+ flex-wrap:wrap;
+ gap:10px;
+ margin-top:24px;
+}
+
+.partner span {
+ border:1px solid var(--border);
+ border-radius:6px;
+ padding:9px 14px;
+ color:var(--navy);
+ font-weight:700;
+ font-size:12px;
+}
+
+.report-section {
+ background:#f1f4f8;
+}
+
+.report-layout {
+ display:grid;
+ grid-template-columns:.8fr 1.2fr;
+ gap:35px;
+ align-items:start;
+}
+
+.report-info h2 {
+ font-family:'Manrope',sans-serif;
+ font-size:32px;
+ line-height:1.3;
+ color:var(--navy);
+ margin:12px 0;
+}
+
+.report-info p {
+ font-size:14px;
+ color:var(--muted);
+ margin-bottom:20px;
+}
+
+.contact-item {
+ padding:15px 0;
+ border-bottom:1px solid #dfe4ec;
+ font-size:13px;
+}
+
+.contact-item strong {
+ display:block;
+ color:var(--navy);
+}
+
+.contact-item a {color:var(--blue)}
+
+.form-box {
+ background:white;
+ border:1px solid var(--border);
+ padding:32px;
+ border-radius:12px;
+ box-shadow:0 10px 30px rgba(16,28,50,.035);
+}
+
+.form-box h3 {
+ color:var(--navy);
+ font-size:21px;
+ margin-bottom:5px;
+}
+
+.form-sub {
+ font-size:12px;
+ color:var(--muted);
+ margin-bottom:25px;
+}
+
+.form-group {margin-bottom:18px}
+
+.form-group label {
+ display:block;
+ font-size:12px;
+ font-weight:700;
+ color:#35445b;
+ margin-bottom:8px;
+}
+
+input,select,textarea {
+ width:100%;
+ border:1px solid #dfe4ec;
+ border-radius:7px;
+ padding:13px 14px;
+ font-family:inherit;
+ font-size:13px;
+ outline:none;
+ background:#fff;
+ color:var(--text);
+}
+
+input:focus,select:focus,textarea:focus {
+ border-color:#7187a6;
+ box-shadow:0 0 0 3px rgba(36,60,96,.07);
+}
+
+textarea {
+ resize:vertical;
+ min-height:125px;
+}
+
+.form-row {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:15px;
+}
+
+.anonymous {
+ display:flex;
+ align-items:center;
+ gap:10px;
+ margin:15px 0;
+ font-size:12px;
+ color:#536176;
+}
+
+.anonymous input {
+ width:16px;
+ height:16px;
+ accent-color:var(--navy);
+}
+
+.notice {
+ background:#fff8eb;
+ border:1px solid #f0dfbd;
+ padding:14px;
+ border-radius:7px;
+ font-size:11px;
+ color:#80602d;
+ margin:18px 0;
+}
+
+.submit-btn {
+ width:100%;
+ padding:14px;
+ background:var(--navy);
+ border:0;
+ border-radius:7px;
+ color:white;
+ font-size:13px;
+ font-weight:700;
+}
+
+.submit-btn:hover {background:var(--blue)}
+
+footer {
+ background:#101c32;
+ color:white;
+ padding:48px 0 22px;
+}
+
+.footer-grid {
+ display:grid;
+ grid-template-columns:1.5fr 1fr 1fr;
+ gap:35px;
+ margin-bottom:35px;
+}
+
+footer h3 {
+ font-size:17px;
+ margin-bottom:12px;
+}
+
+footer p,footer a {
+ font-size:12px;
+ color:#aebbd0;
+}
+
+footer a {display:block;margin:8px 0}
+
+.copyright {
+ border-top:1px solid #30405a;
+ padding-top:20px;
+ font-size:11px;
+ color:#8493aa;
+ text-align:center;
+}
+
+.mobile-links {
+ display:none;
+}
+
+@media(max-width:750px) {
+ .nav-links {
+ display:none;
+ position:absolute;
+ top:70px;
+ left:0;
+ right:0;
+ background:white;
+ padding:22px;
+ flex-direction:column;
+ border-bottom:1px solid var(--border);
+ }
+ .nav-links.active {display:flex}
+ .menu-btn {display:block}
+ .hero {padding:75px 0}
+ .cards {grid-template-columns:1fr}
+ .about-grid,.report-layout {grid-template-columns:1fr;gap:30px}
+ .footer-grid {grid-template-columns:1fr}
+ .form-row {grid-template-columns:1fr}
+ .section {padding:65px 0}
+ .form-box {padding:22px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+ <div class="nav-inner">
+  <a href="#home" class="logo">
+   <div class="logo-icon">E</div>
+   <div>
+    EPSILON CENTER
+    <small>PUBLIC COMPLAINT CENTER</small>
+   </div>
+  </a>
+
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+  <div class="nav-links" id="navLinks">
+   <a href="#home">Home</a>
+   <a href="#layanan">Layanan</a>
+   <a href="#tentang">Tentang</a>
+   <a href="#laporan" class="nav-button">Buat Laporan</a>
+  </div>
+ </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <span class="tag">EPSILON CENTER ID × IPPI</span>
+   <h1>
+    Bersama Mewujudkan
+    <span>Ruang Digital</span>
+    yang Aman.
+   </h1>
+   <p>
+    Platform informasi dan pengaduan masyarakat untuk
+    membantu meningkatkan kesadaran, kepedulian, serta
+    perlindungan terhadap berbagai bentuk kekerasan
+    dan penyalahgunaan di ruang digital.
+   </p>
+   <div class="actions">
+    <a href="#laporan" class="btn btn-primary">Ajukan Pengaduan →</a>
+    <a href="#tentang" class="btn btn-outline">Pelajari Lebih Lanjut</a>
+   </div>
+  </div>
+ </div>
+</header>
+
+<!-- SERVICES -->
+<section class="section" id="layanan">
+ <div class="container">
+  <div class="section-heading">
+   <span class="eyebrow">Ruang Lingkup</span>
+   <h2>Jenis Pengaduan</h2>
+   <p>
+    Mengenali berbagai bentuk pelanggaran merupakan langkah
+    awal untuk menciptakan lingkungan yang lebih aman.
+   </p>
+  </div>
+
+  <div class="cards">
+
+   <div class="card">
+    <div class="card-icon">01</div>
+    <h3>Perlindungan Anak</h3>
+    <p>
+     Pengaduan terkait dugaan eksploitasi seksual anak,
+     grooming, pendekatan predator, dan tindakan
+     yang mengancam keselamatan anak.
+    </p>
+   </div>
+
+   <div class="card">
+    <div class="card-icon">02</div>
+    <h3>Cyberbullying</h3>
+    <p>
+     Perundungan digital, intimidasi, penghinaan,
+     ancaman, dan pelecehan melalui media sosial
+     maupun platform komunikasi.
+    </p>
+   </div>
+
+   <div class="card">
+    <div class="card-icon">03</div>
+    <h3>Pelecehan Online</h3>
+    <p>
+     Tindakan pelecehan, pemaksaan, manipulasi,
+     atau perilaku tidak pantas melalui
+     media elektronik.
+    </p>
+   </div>
+
+   <div class="card">
+    <div class="card-icon">04</div>
+    <h3>Penipuan Digital</h3>
+    <p>
+     Dugaan penipuan, penyamaran identitas,
+     manipulasi, dan aktivitas mencurigakan
+     di lingkungan digital.
+    </p>
+   </div>
+
+   <div class="card">
+    <div class="card-icon">05</div>
+    <h3>Penyalahgunaan Data</h3>
+    <p>
+     Penyebaran informasi pribadi tanpa izin,
+     pelanggaran privasi, dan penyalahgunaan
+     identitas digital.
+    </p>
+   </div>
+
+   <div class="card">
+    <div class="card-icon">06</div>
+    <h3>Pengaduan Lainnya</h3>
+    <p>
+     Masalah sosial dan keamanan digital
+     lainnya yang membutuhkan perhatian
+     serta tindak lanjut.
+    </p>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="tentang">
+ <div class="container">
+  <div class="about-grid">
+
+   <div class="about-info">
+    <span class="eyebrow">Tentang Kami</span>
+    <h2>Memberikan Ruang untuk Suara Masyarakat.</h2>
+
+    <p>
+     Epsilon Center ID merupakan konsep pusat informasi
+     dan pengaduan masyarakat yang berfokus pada
+     kepedulian sosial, keamanan digital, serta
+     perlindungan anak.
+    </p>
+
+    <p>
+     Melalui kolaborasi dengan IPPI, platform ini
+     diharapkan menjadi sarana penyampaian informasi
+     dan pengaduan yang mudah diakses oleh masyarakat.
+    </p>
+
+    <div class="partner">
+     <span>Epsilon Center ID</span>
+     <span>IPPI</span>
+    </div>
+   </div>
+
+   <div class="about-panel">
+    <span class="tag">OUR COMMITMENT</span>
+    <h3>Keselamatan dan Kepedulian adalah Prioritas.</h3>
+    <p>
+     Kami percaya bahwa setiap individu berhak mendapatkan
+     lingkungan yang aman, baik di dunia nyata maupun
+     di ruang digital.
+     <br><br>
+     Setiap laporan perlu diperlakukan dengan serius,
+     menjaga privasi pelapor, dan ditangani secara
+     bertanggung jawab.
+    </p>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- REPORT -->
+<section class="section report-section" id="laporan">
+ <div class="container">
+
+  <div class="report-layout">
+
+   <div class="report-info">
+    <span class="eyebrow">Public Reporting</span>
+    <h2>Sampaikan Pengaduan Anda.</h2>
+    <p>
+     Gunakan formulir berikut untuk menyampaikan
+     informasi mengenai dugaan pelanggaran atau
+     masalah keamanan digital.
+    </p>
+
+    <div class="contact-item">
+     <strong>Email Pengaduan</strong>
+     <a href="mailto:orbixba92@gmail.com">
+      orbixba92@gmail.com
+     </a>
+    </div>
+
+    <div class="contact-item">
+     <strong>WhatsApp</strong>
+     <a href="https://wa.me/66972802582" target="_blank">
+      +66 97 280 2582
+     </a>
+    </div>
+
+    <div class="contact-item">
+     <strong>Organisasi</strong>
+     <span>Epsilon Center ID × IPPI</span>
+    </div>
+   </div>
+
+   <div class="form-box">
+    <h3>Formulir Pengaduan</h3>
+    <p class="form-sub">
+     Isi informasi yang diperlukan dengan benar.
+    </p>
+
+    <form id="reportForm">
+
+     <div class="form-row">
+      <div class="form-group">
+       <label>Nama Pelapor (Opsional)</label>
+       <input type="text" id="name" placeholder="Nama Anda">
+      </div>
+
+      <div class="form-group">
+       <label>Kontak (Opsional)</label>
+       <input type="text" id="contact" placeholder="Email / WhatsApp">
+      </div>
+     </div>
+
+     <div class="form-group">
+      <label>Kategori Pengaduan *</label>
+      <select id="category" required>
+       <option value="">Pilih kategori</option>
+       <option>Perlindungan Anak / Grooming</option>
+       <option>Cyberbullying</option>
+       <option>Pelecehan Online</option>
+       <option>Penipuan Digital</option>
+       <option>Penyalahgunaan Data</option>
+       <option>Lainnya</option>
+      </select>
+     </div>
+
+     <div class="form-group">
+      <label>Platform / Lokasi Kejadian (Opsional)</label>
+      <input type="text" id="platform"
+       placeholder="Contoh: Instagram, WhatsApp, Game Online">
+     </div>
+
+     <div class="form-group">
+      <label>Deskripsi Pengaduan *</label>
+      <textarea id="description" required
+       placeholder="Jelaskan kejadian secara singkat, faktual, dan tanpa mencantumkan data pribadi yang tidak diperlukan."></textarea>
+     </div>
+
+     <div class="anonymous">
+      <input type="checkbox" id="anonymous">
+      <label for="anonymous">Saya ingin menyampaikan laporan secara anonim.</label>
+     </div>
+
+     <div class="notice">
+      <strong>Perlindungan Privasi:</strong>
+      Jangan memasukkan kata sandi, alamat rumah,
+      nomor identitas, foto intim, atau materi eksploitasi
+      seksual anak ke dalam formulir ini.
+      Jangan mengunggah atau menyebarkan materi tersebut.
+     </div>
+
+     <div class="anonymous">
+      <input type="checkbox" id="consent" required>
+      <label for="consent">
+       Saya menyatakan informasi yang disampaikan merupakan
+       informasi yang saya ketahui dan dapat dipertanggungjawabkan.
+      </label>
+     </div>
+
+     <button type="submit" class="submit-btn">
+      Lanjutkan Pengaduan →
+     </button>
+
+     <p style="font-size:11px;color:#8a94a4;margin-top:13px">
+      Formulir ini merupakan simulasi frontend.
+      Data tidak disimpan atau dikirim otomatis.
+     </p>
+
+    </form>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+ <div class="container">
+
+  <div class="footer-grid">
+
+   <div>
+    <h3>EPSILON CENTER ID</h3>
+    <p>
+     Public Complaint & Digital Safety Center.
+     Mendorong kepedulian masyarakat terhadap
+     keselamatan dan keamanan digital.
+    </p>
+   </div>
+
+   <div>
+    <h3>Navigasi</h3>
+    <a href="#home">Home</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#laporan">Laporan</a>
+   </div>
+
+   <div>
+    <h3>Hubungi Kami</h3>
+    <a href="mailto:orbixba92@gmail.com">Email</a>
+    <a href="https://wa.me/66972802582" target="_blank">WhatsApp</a>
+   </div>
+
+  </div>
+
+  <div class="copyright">
+   © 2026 Epsilon Center ID × IPPI.
+   All Rights Reserved.
+   <br>
+   Public Complaint & Digital Safety Initiative.
+  </div>
+
+ </div>
+</footer>
+
+<script>
+function toggleMenu() {
+ document.getElementById("navLinks").classList.toggle("active");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+ link.addEventListener("click", () => {
+  document.getElementById("navLinks").classList.remove("active");
+ });
+});
+
+document.getElementById("reportForm").addEventListener("submit", function(e) {
+ e.preventDefault();
+
+ const name = document.getElementById("name").value.trim();
+ const contact = document.getElementById("contact").value.trim();
+ const category = document.getElementById("category").value;
+ const platform = document.getElementById("platform").value.trim();
+ const description = document.getElementById("description").value.trim();
+ const anonymous = document.getElementById("anonymous").checked;
+
+ if (!category || !description || !document.getElementById("consent").checked) {
+  alert("Mohon lengkapi informasi wajib.");
+  return;
+ }
+
+ const report = `
+EPSILON CENTER ID × IPPI
+PUBLIC COMPLAINT
+
+Nama: ${anonymous ? "Anonim" : (name || "Tidak dicantumkan")}
+Kontak: ${anonymous ? "Tidak dicantumkan" : (contact || "-")}
+Kategori: ${category}
+Platform: ${platform || "-"}
+
+Deskripsi:
+${description}
+
+Catatan: Laporan awal melalui formulir frontend.
+ `;
+
+ const subject = encodeURIComponent("Pengaduan - Epsilon Center ID");
+ const body = encodeURIComponent(report);
+
+ const emailURL =
+  "mailto:orbixba92@gmail.com?subject=" + subject + "&body=" + body;
+
+ if (confirm(
+  "Formulir telah disiapkan. Lanjutkan dengan membuka aplikasi email untuk mengirim laporan?"
+ )) {
+  window.location.href = emailURL;
+ }
+});
+</script>
+
+</body>
+</html>
